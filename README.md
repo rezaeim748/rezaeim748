@@ -25,6 +25,10 @@
 - [**DocuMind — Full-Stack Hybrid RAG Assistant**](https://github.com/rezaeim748/documind-RAG): Document Q&A web application with hybrid BM25/TF-IDF retrieval, grounded citations, multi-provider LLM support, and an evaluation harness.
 - [**NavLab-ROS2 — LiDAR & EKF Navigation Sandbox**](https://github.com/rezaeim748/lidar-ekf-navigation-ROS2): Dockerized ROS 2 (C++17 & Python) 2D autonomous navigation stack with LiDAR obstacle avoidance, EKF localization, and an interactive replay viewer.
 - [**DataPulse-ETL — Data Quality & Anomaly Pipeline**](https://github.com/rezaeim748/data-quality-anomaly-ETL): Idempotent Bronze–Silver–Gold DuckDB SQL ETL pipeline with Pydantic validation, SPC anomaly alerting, and a FastAPI monitoring dashboard.
+- [**OpsAgent MCP — Tool-Calling Incident Agent**](https://github.com/rezaeim748/incident-agent-guardrails-MCP): Multi-step incident-investigation agent backed by a Model Context Protocol (MCP) JSON-RPC 2.0 server, SQL read-only guardrails, and an 8-case eval harness.
+- [**3D Point-Cloud Perception & ICP Registration**](https://github.com/rezaeim748/pointcloud-clustering-ICP): 3D LiDAR voxel downsampling, RANSAC ground segmentation, KDTree 3D obstacle clustering, and SVD ICP with an interactive 3D orbit viewer.
+- [**YOLO ONNX + SORT Multi-Object Tracking**](https://github.com/rezaeim748/yolo-sort-tracking-ONNX): YOLOv8 ONNX decoder + vectorized NMS, 7-state Kalman/Hungarian SORT tracker, and unique-ID zone-crossing analytics.
+- [**Cloud-Native ML Observability & Kubernetes**](https://github.com/rezaeim748/cloud-mlops-prometheus-K8s): FastAPI ML service with Prometheus `/metrics` drift gauges, Kubernetes HPA manifests, Helm chart, Terraform IaC, and Grafana dashboard JSON.
 - [**Medical Image Segmentation (U-Net)**](https://github.com/rezaeim748/image-segmentation-unet): PyTorch U-Net pipeline for ultrasound image preprocessing and segmentation.
 - [**DistilBERT Named Entity Recognition**](https://github.com/rezaeim748/DistilBERT-for-NER): Token-classification pipeline on frozen DistilBERT for CoNLL-2003 named entity recognition.
 
