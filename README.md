@@ -11,30 +11,28 @@
 
 ## 💻 What I Work On
 
-- 👁️ **Industrial Computer Vision & Edge Inference:** Multi-task defect classification/localization, PyTorch-to-ONNX Runtime optimization (FP32/INT8), latency benchmarking, and prediction drift monitoring.
-- 🤖 **Robotics, ROS 2 & Visual SLAM:** Monocular visual SLAM evaluation and diagnostics for indoor drone navigation (ScaDS.AI Living Lab), ROS 2 C++17/Python stacks, LiDAR obstacle avoidance, and SE(2) EKF sensor fusion.
-- 🧠 **LLMs, RAG & Full-Stack AI Applications:** Hybrid retrieval (BM25 + TF-IDF RRF), grounded citation pipelines, automated evaluation harnesses, FastAPI backends, and React/TypeScript UIs.
-- 🗄️ **Data Engineering & Analytical SQL:** Idempotent Bronze–Silver–Gold ETL pipelines (DuckDB/SQLite), Pydantic validation & quarantine gates, and Statistical Process Control (SPC) anomaly alerting.
+- 👁️ **Computer Vision & Edge AI:** Deep learning for visual perception, image classification, segmentation, and efficient model deployment.
+- 🤖 **Robotics & Visual SLAM:** Autonomous navigation, sensor fusion, localization, and perception systems for mobile robots.
+- 🧠 **NLP, LLMs & AI Applications:** Transformer-based language models, retrieval-augmented generation, and full-stack AI software.
+- 🗄️ **Data Engineering & Analytics:** Automated ETL pipelines, analytical SQL, data quality validation, and anomaly detection.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Stack | Highlights |
-|---|---|---|
-| [**InspectCV — Industrial Defect Inspection**](https://github.com/rezaeim748/defect-inspection-CV) | PyTorch, ONNX Runtime, FastAPI, React/TS, Docker, CI | Multi-task defect classification + heatmap localization; **96.27%** 6-class acc, **97.01%** PASS/DEFECT acc & **78.76%** mask IoU on the real Magnetic Tile dataset at **1.89 ms** CPU latency (528 FPS, 7.2× PyTorch speedup) |
-| [**DocuMind — Full-Stack Hybrid RAG Assistant**](https://github.com/rezaeim748/documind-RAG) | FastAPI, React/TS, SQLite, Gemini/Ollama, Docker, CI | Hybrid BM25 + TF-IDF RRF document Q&A with clickable inline citations, multi-provider LLM + offline extractive fallback, and automated RAG evaluation harness (`Recall@k`, MRR, latency) |
-| [**NavLab-ROS2 — LiDAR & EKF Navigation Sandbox**](https://github.com/rezaeim748/lidar-ekf-navigation-ROS2) | ROS 2 Jazzy, C++17 (`rclcpp`), Python (`rclpy`), Docker, CI | 72-beam 2D LiDAR obstacle avoidance + Mahalanobis-gated SE(2) EKF cutting odometry ATE drift **95.6%–98.0%** across 3 simulated scenarios, with an interactive HTML5 replay viewer |
-| [**DataPulse-ETL — Data Quality & SPC Pipeline**](https://github.com/rezaeim748/data-quality-anomaly-ETL) | Python, DuckDB SQL, Pydantic v2, FastAPI, Docker, CI | Idempotent Bronze→Silver→Gold ETL with row-level quarantine, trailing 12h SQL window-function SPC & SLA alerting, 10–20× bulk SQL upsert speedup, and live monitoring dashboard |
-| [**Medical Image Segmentation (U-Net)**](https://github.com/rezaeim748/image-segmentation-unet) | PyTorch, Python, OpenCV | Ultrasound image preprocessing and PyTorch U-Net training achieving **91.68%** mean validation Dice score |
-| [**DistilBERT Named Entity Recognition**](https://github.com/rezaeim748/DistilBERT-for-NER) | PyTorch, Hugging Face Transformers | Token-classification head on frozen DistilBERT for CoNLL-2003 NER with subword label alignment and custom PyTorch + HF Trainer workflows |
+- [**InspectCV — Industrial Visual Defect Inspection**](https://github.com/rezaeim748/defect-inspection-CV): End-to-end PyTorch-to-ONNX Runtime defect classification and localization service with FastAPI, React/TypeScript, and drift monitoring.
+- [**DocuMind — Full-Stack Hybrid RAG Assistant**](https://github.com/rezaeim748/documind-RAG): Document Q&A web application with hybrid BM25/TF-IDF retrieval, grounded citations, multi-provider LLM support, and an evaluation harness.
+- [**NavLab-ROS2 — LiDAR & EKF Navigation Sandbox**](https://github.com/rezaeim748/lidar-ekf-navigation-ROS2): Dockerized ROS 2 (C++17 & Python) 2D autonomous navigation stack with LiDAR obstacle avoidance, EKF localization, and an interactive replay viewer.
+- [**DataPulse-ETL — Data Quality & Anomaly Pipeline**](https://github.com/rezaeim748/data-quality-anomaly-ETL): Idempotent Bronze–Silver–Gold DuckDB SQL ETL pipeline with Pydantic validation, SPC anomaly alerting, and a FastAPI monitoring dashboard.
+- [**Medical Image Segmentation (U-Net)**](https://github.com/rezaeim748/image-segmentation-unet): PyTorch U-Net pipeline for ultrasound image preprocessing and segmentation.
+- [**DistilBERT Named Entity Recognition**](https://github.com/rezaeim748/DistilBERT-for-NER): Token-classification pipeline on frozen DistilBERT for CoNLL-2003 named entity recognition.
 
 ---
 
 ## 🎓 Experience & Education
 
-- 🔬 **Research Intern — ScaDS.AI Living Lab, TU Dresden** *(Oct. 2026–Present)*: Monocular visual SLAM evaluation and diagnostic analysis for indoor drone mapping and navigation.
-- 🎓 **M.Sc. in Computer Science** — TU Dresden *(ongoing, GPA 1.9)*
+- 🔬 **Research Intern — ScaDS.AI Living Lab, TU Dresden** *(Oct. 2026–Present)*
+- 🎓 **M.Sc. in Computer Science** — TU Dresden *(ongoing)*
 - 🎓 **B.Sc. in Computer Engineering** — Amirkabir University of Technology
 
 ---
