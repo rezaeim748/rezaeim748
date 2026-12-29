@@ -20,6 +20,7 @@
 
 ## 🚀 Featured Projects
 
+- [**Predictive Maintenance MLOps — NASA C-MAPSS RUL**](https://github.com/rezaeim748/predictive-maintenance-MLOps): MLflow-tracked Remaining Useful Life forecasting comparing HistGradientBoosting and a PyTorch 1D-CNN on real NASA turbofan telemetry with a FastAPI fleet-health dashboard.
 - [**InspectCV — Industrial Visual Defect Inspection**](https://github.com/rezaeim748/defect-inspection-CV): End-to-end PyTorch-to-ONNX Runtime defect classification and localization service with FastAPI, React/TypeScript, and drift monitoring.
 - [**DocuMind — Full-Stack Hybrid RAG Assistant**](https://github.com/rezaeim748/documind-RAG): Document Q&A web application with hybrid BM25/TF-IDF retrieval, grounded citations, multi-provider LLM support, and an evaluation harness.
 - [**NavLab-ROS2 — LiDAR & EKF Navigation Sandbox**](https://github.com/rezaeim748/lidar-ekf-navigation-ROS2): Dockerized ROS 2 (C++17 & Python) 2D autonomous navigation stack with LiDAR obstacle avoidance, EKF localization, and an interactive replay viewer.
